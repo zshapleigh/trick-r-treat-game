@@ -1,0 +1,143 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// TRICK R TREAT — Ionic Theme Variables
+// Gothic horror palette with CRT-era video game vibes
+// ─────────────────────────────────────────────────────────────────────────────
+
+:root {
+  // ── Brand Palette ───────────────────────────────────────────────────────────
+  --trt-bg-deepest:   #050308;
+  --trt-bg-dark:      #0a0610;
+  --trt-bg-mid:       #110d1a;
+  --trt-bg-panel:     #160e22;
+  --trt-border:       #3a2255;
+
+  --trt-orange:       #ff6a00;
+  --trt-orange-2:     #ff9500;
+  --trt-purple:       #9d00ff;
+  --trt-green:        #00ff88;
+  --trt-red:          #ff2244;
+  --trt-blue:         #00aaff;
+  --trt-gold:         #ffd700;
+
+  --trt-text:         #e8d5b7;
+  --trt-text-dim:     #7a6a55;
+  --trt-text-bright:  #fff8e7;
+
+  // ── Ionic overrides ─────────────────────────────────────────────────────────
+  --ion-color-primary:           var(--trt-orange);
+  --ion-color-primary-rgb:       255, 106, 0;
+  --ion-color-primary-contrast:  #000000;
+  --ion-color-primary-shade:     #cc5500;
+  --ion-color-primary-tint:      #ff8833;
+
+  --ion-color-secondary:         var(--trt-purple);
+  --ion-color-secondary-rgb:     157, 0, 255;
+  --ion-color-secondary-contrast: #ffffff;
+  --ion-color-secondary-shade:   #7a00cc;
+  --ion-color-secondary-tint:    #b033ff;
+
+  --ion-color-tertiary:          var(--trt-gold);
+  --ion-color-tertiary-rgb:      255, 215, 0;
+  --ion-color-tertiary-contrast: #000000;
+  --ion-color-tertiary-shade:    #ccac00;
+  --ion-color-tertiary-tint:     #ffdd33;
+
+  --ion-color-success:           var(--trt-green);
+  --ion-color-success-rgb:       0, 255, 136;
+  --ion-color-success-contrast:  #000000;
+  --ion-color-success-shade:     #00cc6a;
+  --ion-color-success-tint:      #33ffa3;
+
+  --ion-color-warning:           var(--trt-orange-2);
+  --ion-color-warning-rgb:       255, 149, 0;
+  --ion-color-warning-contrast:  #000000;
+  --ion-color-warning-shade:     #cc7700;
+  --ion-color-warning-tint:      #ffaa33;
+
+  --ion-color-danger:            var(--trt-red);
+  --ion-color-danger-rgb:        255, 34, 68;
+  --ion-color-danger-contrast:   #ffffff;
+  --ion-color-danger-shade:      #cc1133;
+  --ion-color-danger-tint:       #ff4466;
+
+  --ion-color-dark:              #0a0610;
+  --ion-color-dark-rgb:          10, 6, 16;
+  --ion-color-dark-contrast:     var(--trt-text);
+  --ion-color-dark-shade:        #050308;
+  --ion-color-dark-tint:         #160e22;
+
+  --ion-color-medium:            #3a2255;
+  --ion-color-medium-rgb:        58, 34, 85;
+  --ion-color-medium-contrast:   var(--trt-text);
+  --ion-color-medium-shade:      #2a1840;
+  --ion-color-medium-tint:       #4a3066;
+
+  --ion-color-light:             #e8d5b7;
+  --ion-color-light-rgb:         232, 213, 183;
+  --ion-color-light-contrast:    #000000;
+  --ion-color-light-shade:       #c4b49a;
+  --ion-color-light-tint:        #f0e4cc;
+
+  // ── App shell ───────────────────────────────────────────────────────────────
+  --ion-background-color:        var(--trt-bg-deepest);
+  --ion-background-color-rgb:    5, 3, 8;
+  --ion-text-color:              var(--trt-text);
+  --ion-text-color-rgb:          232, 213, 183;
+  --ion-border-color:            var(--trt-border);
+  --ion-font-family:             'Share Tech Mono', monospace;
+
+  --ion-toolbar-background:      var(--trt-bg-dark);
+  --ion-toolbar-color:           var(--trt-text);
+  --ion-item-background:         var(--trt-bg-panel);
+  --ion-card-background:         var(--trt-bg-mid);
+
+  --ion-tab-bar-background:      var(--trt-bg-dark);
+  --ion-tab-bar-border-color:    var(--trt-border);
+  --ion-tab-bar-color:           var(--trt-text-dim);
+  --ion-tab-bar-color-selected:  var(--trt-orange);
+
+  --ion-safe-area-top:           env(safe-area-inset-top);
+  --ion-safe-area-bottom:        env(safe-area-inset-bottom);
+}
+
+// ── Typography ────────────────────────────────────────────────────────────────
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Cinzel+Decorative:wght@700&family=Share+Tech+Mono&display=swap');
+
+ion-app { font-family: var(--ion-font-family); }
+
+h1, h2, h3 {
+  font-family: 'Cinzel Decorative', serif;
+  color: var(--trt-orange);
+  text-shadow: 0 0 20px var(--trt-orange);
+}
+
+.retro-label {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 8px;
+  letter-spacing: 2px;
+  color: var(--trt-text-dim);
+}
+
+// ── Ion component resets ──────────────────────────────────────────────────────
+ion-button {
+  --background:       var(--trt-bg-panel);
+  --background-hover: rgba(255,106,0,0.15);
+  --border-color:     var(--trt-border);
+  --border-width:     1px;
+  --border-style:     solid;
+  --color:            var(--trt-text);
+  --border-radius:    0;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 9px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+ion-card {
+  --background: var(--trt-bg-panel);
+  border: 1px solid var(--trt-border);
+  border-radius: 0;
+}
+
+ion-list { --background: var(--trt-bg-mid); }
+ion-item { --background: transparent; --color: var(--trt-text); }
